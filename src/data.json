@@ -1,0 +1,32 @@
+[
+  {
+    "Name": "Lamp",
+    "Src": "../public/bfr-hover.jpeg",
+    "Price": "$45"
+  },
+  {
+    "Name": "Sofa with wood legs",
+    "Src": "../public/bfr-hover1.jpeg",
+    "Price": "$15"
+  },
+  {
+    "Name": "Armchair",
+    "Src": "../public/bfr-hover2.jpeg",
+    "Price": "$5"
+  },
+  {
+    "Name": "Comfort Seat Chair",
+    "Src": "../public/bfr-hover3.jpeg",
+    "Price": "$425"
+  },
+  {
+    "Name": "High Back Boss Chair",
+    "Src": "../public/bfr-hover4.jpeg",
+    "Price": "$25"
+  },
+  {
+    "Name": "Fancy Metal Wall Clock",
+    "Src": "../public/bfr-hover5.jpeg",
+    "Price": "$85"
+  }
+]

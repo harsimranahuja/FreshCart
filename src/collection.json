@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "Lamp",
+    "Src": "../public/bfr-hover.jpeg"
+  },
+  {
+    "Name": "Sofa",
+    "Src": "../public/bfr-hover1.jpeg"
+  },
+  {
+    "Name": "Armchair",
+    "Src": "../public/bfr-hover2.jpeg"
+  },
+  {
+    "Name": "Comfort Chair",
+    "Src": "../public/bfr-hover3.jpeg"
+  },
+  {
+    "Name": "Boss Chair",
+    "Src": "../public/bfr-hover4.jpeg"
+  },
+  {
+    "Name": "Wall Clock",
+    "Src": "../public/bfr-hover5.jpeg"
+  }
+]

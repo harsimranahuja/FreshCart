@@ -1,0 +1,545 @@
+/* "react1\node_modules\@tailwindcss\vite\dist\index.d.mts"; */
+/* You can also add your own custom CSS here */
+@import "tailwindcss";
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+#navbar1 {
+  width: 100vw;
+  /* background-color:#FFFFFF; */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  /* padding: 0px; */
+  font-size: 13px;
+  position: relative;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  flex-wrap: wrap;
+  position: fixed;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 10px;
+  background-color: #FFFFFF;
+}
+
+#navbar1 .logo img {
+  width: 200px;
+  height: 60px;
+  /* background-color: red; */
+}
+
+.nav1 ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  font-size: 15px;
+  font-weight: 400;
+
+
+}
+
+.nav1 ul li {
+  list-style: none;
+}
+
+.nav1 ul li a {
+  text-decoration: none;
+  /* color: black; */
+  display: flex;
+  align-items: center;
+}
+
+/* #navbar img{
+  width: 20px;
+  height: 20px;
+} */
+.searchbar {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.countries {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+
+.searchbar .countries img {
+  width: 20px;
+}
+
+.searchbar img {
+  width: 20px;
+}
+
+/* Main1 */
+.main1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* position: relative; */
+  background-color: #f4f4e7;
+  margin-bottom: 50px;
+}
+
+.outerfirstCont {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.text-cont1 {
+  width: 700px;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 100px;
+}
+
+.newarrival1 {
+  width: 101px !important;
+  padding: 10px;
+  background-color: #0EA5E9;
+  color: #FFFFFF;
+}
+
+.text-cont1 h1 {
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.text-cont1 a {
+  width: 130px;
+  text-decoration: none;
+  color: black;
+  border: 2px solid black;
+  padding: 10px;
+}
+
+.imgcont img {
+  width: 600px;
+  height: 700px;
+}
+
+.rotatingimg {
+  width: 90px;
+  height: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  padding: 10px;
+  position: absolute;
+  bottom: -90px;
+  right: 48%;
+}
+
+#circlechair {
+  animation: linear rotatees 20s infinite;
+}
+
+@keyframes rotatees {
+  0% {
+    transform: rotate(360deg);
+  }
+
+  100% {
+    transform: rotate(0);
+  }
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.outercircle .sofaacircle {
+  position: absolute;
+  bottom: 20%;
+  left: 23%;
+  animation: linear rotate 3s infinite;
+
+}
+
+/* Main2 */
+.cardsAll {
+
+  display: flex;
+  justify-content: space-between;
+  /* padding: 50px; */
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 80px;
+  margin-top: 50px;
+}
+
+.card0 {
+  width: 200px;
+  height: 250px;
+  /* border: 2px solid black; */
+  /* box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px; */
+
+}
+
+.main2 {
+  display: flex;
+  flex-direction: column;
+  margin-top: 90px;
+  /* padding: 20px; */
+
+}
+
+.rateit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.titleMain2 {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+}
+
+.NewArrivalSec {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.viewAllbtn {
+  width: 10%;
+  float: right;
+  position: relative;
+  bottom: 0;
+}
+
+.viewAllbtn a {
+  position: absolute;
+  bottom: 0;
+}
+
+.NewArrivalSec h3 {
+  font-size: 30px;
+  font-weight: 500;
+  font-family: "Lexend Deca", sans-serif;
+}
+
+.cardDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px;
+}
+
+.nameOfItem {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.brand h3 {
+  color: #656056;
+}
+
+.subbrand {
+  display: flex;
+  gap: 5px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.colors {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+
+.c1 {
+  width: 15px;
+  height: 15px;
+  background-color: #0EA5E9;
+}
+
+.c2 {
+  width: 15px;
+  height: 15px;
+  background-color: darkmagenta;
+}
+
+.c3 {
+  width: 15px;
+  height: 15px;
+  background-color: black;
+}
+
+/* Textslider */
+.TextSlider1 {
+  width: fit-content;
+  display: flex;
+  flex-direction: row;
+  height: 260px;
+  font-size: 90px;
+  overflow: hidden;
+  padding: 10px;
+  gap: 30px;
+  animation: linear Slider 10s infinite;
+
+}
+
+.TextSlider1 h1 {
+  display: flex;
+  flex-shrink: 0;
+
+}
+
+@keyframes Slider {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.Bgimg {
+  /* width: 100vw; */
+  height: 800px;
+  background-image: url(../public/shop-the-look-img-big.jpg);
+  background-size: cover;
+
+}
+
+/* Main3 */
+.Main3 {
+  width: 98vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.SubMain3 {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+
+
+}
+
+.MainTitle {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 40px;
+  margin-top: 90px;
+  letter-spacing: 2px;
+  /* font-size: 28px; */
+}
+
+.MainTitle h3 {
+  font-size: 35px;
+}
+
+.MainCard {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  gap: 30px;
+  padding: 50px;
+  /* width:80vw */
+}
+
+.Main3Card img {
+  width: 230px;
+  height: 300px;
+}
+
+.Main3Card {
+  position: relative;
+}
+
+.veiwbtn-main3 {
+  position: absolute;
+  bottom: 10px;
+  right: 28%;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.veiwbtn-main3 a {
+  display: flex;
+  flex-direction: row;
+  text-decoration: none;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: black;
+}
+
+/* Main4 */
+.Main4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.SubMain4 {
+  width: 90vw;
+}
+
+.Maintitle4 {
+  padding: 50px;
+}
+
+.Maintitle4 h2 {
+  font-size: 40px;
+  font-weight: 200;
+}
+
+.Main3content {
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 50px;
+}
+
+.leftimg img {
+  height: 600px;
+  width: 650px;
+}
+
+.rightimg img {
+  width: 400px;
+  height: 450px;
+}
+
+.rightbtn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  gap: 10px;
+}
+
+/* Review btn */
+
+.ReviewCont {
+  width: 99vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background-color: #201f1d;
+  color: #FFFFFF;
+  padding: 50px;
+}
+
+.ReviewBox {
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+
+}
+
+.ReviewBox img {
+  width: 40px;
+  border-radius: 50%;
+}
+
+.TextReview {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.TextReview h3 {
+  font-weight: 200;
+  font-size: 30px;
+}
+
+.slideBtns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Main5 */
+.M5-card {
+  width: 400px;
+}
+
+.M5-card img {
+  width: 400px;
+}
+
+.fixed-btn1 {
+  position: fixed;
+  padding: 20px;
+  right: 20px;
+  bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid black;
+  background-color: #FFFFFF;
+}
+
+.footer1 {
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: beige; */
+  border: 1px solid black;
+}
+
+.Admin {
+  padding: 100px;
+}
